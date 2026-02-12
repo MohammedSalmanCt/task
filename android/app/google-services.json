@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "68133903485",
+    "project_id": "uaatest",
+    "storage_bucket": "uaatest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68133903485:android:d28bca86ef7f9d5e042514",
+        "android_client_info": {
+          "package_name": "com.example.task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjeoETR42ngngJ-dTQfS2rioRK-dgVgJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68133903485:android:40ce13068642f71e042514",
+        "android_client_info": {
+          "package_name": "com.example.uaatask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjeoETR42ngngJ-dTQfS2rioRK-dgVgJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
